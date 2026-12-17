@@ -1,0 +1,9 @@
+V1.8 release artifact checks
+
+Plugin JAR: MergedVolumeDeltaProfile_V1_8.jar
+JAR SHA-256: 426b1658195d920b84bcddd6bdf6431465746fa7d3f1ea56f584ed8ad89a925a
+
+Sanitized source project ZIP: MergedVolumeDeltaProfile_V1_8_Source_Public.zip
+Source ZIP SHA-256: 18e1ed9476ba6a7fd6886d14b5f2c88bfa19c765fd259114f622156c6707c6e0
+
+The source ZIP excludes the SDK binaries. It includes source, build scripts, verification notes and the packaged V1.8 plugin. Obtain the official MotiveWave SDK separately.
